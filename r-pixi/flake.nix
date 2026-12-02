@@ -4,7 +4,7 @@
   inputs.nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.05";
   # Keep the base toolchain stable while selecting an up-to-date Pixi.
   # Updated by the monthly cache-verified Pixi workflow. No flake.lock ships with the template.
-  inputs.nixpkgs-pixi.url = "github:NixOS/nixpkgs/4fe25e12eb9f4c744966dd3de5a05246cf098601";
+  inputs.nixpkgs-pixi.url = "github:NixOS/nixpkgs/19160084b0cc42000496021458929aa1b5c34f81";
 
   outputs = { nixpkgs, nixpkgs-pixi, ... }:
     let
